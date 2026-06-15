@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.env
+/dist
+/.next
+
+# macOS
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Visual Studio Code
+.vscode/
+
+# OS
+Thumbs.db
