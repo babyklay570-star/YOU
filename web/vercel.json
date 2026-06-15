@@ -9,11 +9,24 @@
   ],
   "routes": [
     {
-      "src": "^/(.*)",
+      "src": "^/static/(.*)$",
+      "dest": "/web/public/$1"
+    },
+    {
+      "src": "^/(.*)$",
       "dest": "/web/$1"
     }
   ],
   "env": {
     "NEXT_PUBLIC_API_URL": "@next_public_api_url"
+  },
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_API_URL": "@next_public_api_url"
+    }
+  },
+  "github": {
+    "enabled": true,
+    "autoJobCancelation": true
   }
 }
